@@ -27,23 +27,29 @@ export function ProductGallery() {
             Inspire-se com apresentações que vão deixar seus clientes com água na boca.
           </p>
         </div>
-        <Carousel className="w-full max-w-4xl mx-auto" opts={{ loop: true }}>
-          <CarouselContent>
+        <Carousel 
+          className="w-full max-w-lg mx-auto" 
+          opts={{ loop: true }}
+          orientation="vertical"
+        >
+          <CarouselContent className="h-[300px] md:h-[400px]">
             {images.map((image, index) => (
               <CarouselItem key={index}>
-                <Image
-                  src={image.src}
-                  alt={image.alt}
-                  width={600}
-                  height={400}
-                  className="w-full rounded-3xl object-cover aspect-video"
-                  data-ai-hint={image.hint}
-                />
+                <div className="p-1 h-full">
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={600}
+                      height={400}
+                      className="w-full h-full rounded-3xl object-cover"
+                      data-ai-hint={image.hint}
+                    />
+                </div>
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="ml-14" />
-          <CarouselNext className="mr-14" />
+          <CarouselPrevious className="top-1/2 -translate-y-1/2 left-4 md:-left-12" />
+          <CarouselNext className="top-1/2 -translate-y-1/2 right-4 md:-right-12" />
         </Carousel>
       </div>
     </section>
