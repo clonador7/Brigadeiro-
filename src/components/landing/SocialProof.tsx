@@ -18,7 +18,7 @@ const testimonials = [
     hint: "ebook cover"
   },
   {
-    image: "https://i.imgur.com/vU33b2N.png",
+    image: "https://i.imgur.com/cskmH3T.png",
     hint: "chat message feedback"
   },
   {
