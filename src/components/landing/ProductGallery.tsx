@@ -28,28 +28,27 @@ export function ProductGallery() {
           </p>
         </div>
         <Carousel 
-          className="w-full max-w-lg mx-auto" 
+          className="w-full max-w-4xl mx-auto" 
           opts={{ loop: true }}
-          orientation="vertical"
         >
-          <CarouselContent className="h-[300px] md:h-[400px]">
+          <CarouselContent>
             {images.map((image, index) => (
-              <CarouselItem key={index}>
-                <div className="p-1 h-full">
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                <div className="p-1">
                     <Image
                       src={image.src}
                       alt={image.alt}
                       width={600}
                       height={400}
-                      className="w-full h-full rounded-3xl object-cover"
+                      className="w-full h-full rounded-2xl object-cover"
                       data-ai-hint={image.hint}
                     />
                 </div>
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="top-1/2 -translate-y-1/2 left-4 md:-left-12" />
-          <CarouselNext className="top-1/2 -translate-y-1/2 right-4 md:-right-12" />
+          <CarouselPrevious />
+          <CarouselNext />
         </Carousel>
       </div>
     </section>
