@@ -31,7 +31,7 @@ export function OfferSection() {
         </div>
         <div className="flex flex-col items-center gap-6">
           <Image
-            src="https://placehold.co/400x500.png"
+            src="https://i.imgur.com/lSqS1fd.png"
             width={400}
             height={500}
             alt="E-book Dossiê do Brigadeiro"
