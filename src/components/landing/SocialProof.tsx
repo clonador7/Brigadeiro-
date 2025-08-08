@@ -26,7 +26,7 @@ const testimonials = [
     hint: "chat message testimonial"
   },
   {
-    image: "https://i.imgur.com/KA3VH4E.png",
+    image: "https://i.imgur.com/klJB4Hx.png",
     hint: "chat message review"
   },
 ];
