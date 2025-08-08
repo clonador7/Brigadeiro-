@@ -19,7 +19,7 @@ export function FinalCta() {
           <div className="w-full max-w-md mx-auto pt-4">
             <Button asChild size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-8 rounded-full">
               <Link href="#purchase-section">
-                Quero aproveitar o desconto!
+                QUERO MEU ACESSO AGORA!
               </Link>
             </Button>
           </div>
