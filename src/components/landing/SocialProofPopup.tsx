@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { CheckCircle, CreditCard, ShoppingCart } from 'lucide-react';
+import { CreditCard, ShoppingCart } from 'lucide-react';
 import Image from 'next/image';
 
 const purchaseData = [
@@ -20,15 +20,31 @@ export function SocialProofPopup() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
-    const showInterval = setInterval(() => {
-      setIsVisible(true);
-      setTimeout(() => {
-        setIsVisible(false);
-        setCurrentIndex((prevIndex) => (prevIndex + 1) % purchaseData.length);
-      }, 7000); // Popup stays visible for 7 seconds
-    }, 15000); // Popup appears every 15 seconds
+    // Start showing popup after an initial delay
+    const initialTimeout = setTimeout(() => {
+        setIsVisible(true);
 
-    return () => clearInterval(showInterval);
+        // Hide it after 7 seconds
+        setTimeout(() => {
+            setIsVisible(false);
+            setCurrentIndex((prevIndex) => (prevIndex + 1) % purchaseData.length);
+        }, 7000);
+
+        // Then set the interval for subsequent popups
+        const showInterval = setInterval(() => {
+          setIsVisible(true);
+          setTimeout(() => {
+            setIsVisible(false);
+            setCurrentIndex((prevIndex) => (prevIndex + 1) % purchaseData.length);
+          }, 7000); // Popup stays visible for 7 seconds
+        }, 15000); // Popup appears every 15 seconds
+
+        return () => clearInterval(showInterval);
+
+    }, 5000); // Initial delay of 5 seconds
+
+
+    return () => clearTimeout(initialTimeout);
   }, []);
   
   const currentPurchase = purchaseData[currentIndex];
@@ -41,21 +57,21 @@ export function SocialProofPopup() {
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: -100, transition: { duration: 0.5 } }}
           transition={{ type: 'spring', stiffness: 100, damping: 20 }}
-          className="fixed bottom-5 left-5 z-50"
+          className="fixed bottom-4 left-4 z-50 md:bottom-5 md:left-5"
         >
-          <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-4 max-w-sm flex items-start gap-4">
-            <div className="bg-primary/10 text-primary p-3 rounded-full">
-              <ShoppingCart className="w-6 h-6" />
+          <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-3 max-w-[calc(100vw-2rem)] flex items-start gap-3 md:p-4 md:gap-4 md:max-w-sm">
+            <div className="bg-primary/10 text-primary p-2 md:p-3 rounded-full">
+              <ShoppingCart className="w-5 h-5 md:w-6 md:h-6" />
             </div>
-            <div className="text-sm">
+            <div className="text-xs md:text-sm">
                 <p>
                     <span className="font-bold text-primary">{currentPurchase.name}</span> de {currentPurchase.city} acabou de comprar.
                 </p>
                 <div className="flex items-center gap-2 text-gray-500 mt-1">
-                    {currentPurchase.icon}
-                    <span className="font-medium text-xs">{currentPurchase.method}</span>
+                    <div className="w-4 h-4 md:w-auto md:h-auto">{currentPurchase.icon}</div>
+                    <span className="font-medium text-[10px] md:text-xs">{currentPurchase.method}</span>
                     <span className="text-gray-400 text-xs">•</span>
-                    <span className="text-xs">{currentPurchase.time}</span>
+                    <span className="text-[10px] md:text-xs">{currentPurchase.time}</span>
                 </div>
             </div>
           </div>
