@@ -23,7 +23,7 @@ export function AboutExpert() {
           </div>
           <div className="order-1 md:order-2 flex justify-center">
              <Image
-                src="https://placehold.co/500x500.png"
+                src="https://i.imgur.com/O77hyIZ.jpeg"
                 width={500}
                 height={500}
                 alt="Foto da Confeiteira"
