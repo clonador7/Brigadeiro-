@@ -57,21 +57,21 @@ export function SocialProofPopup() {
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: -100, transition: { duration: 0.5 } }}
           transition={{ type: 'spring', stiffness: 100, damping: 20 }}
-          className="fixed bottom-4 left-4 z-50 md:bottom-5 md:left-5"
+          className="fixed bottom-4 left-4 z-50"
         >
-          <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-3 max-w-[calc(100vw-2rem)] flex items-start gap-3 md:p-4 md:gap-4 md:max-w-sm">
-            <div className="bg-primary/10 text-primary p-2 md:p-3 rounded-full">
-              <ShoppingCart className="w-5 h-5 md:w-6 md:h-6" />
+          <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-3 max-w-[calc(100vw-2rem)] flex items-start gap-3 md:max-w-sm">
+            <div className="bg-primary/10 text-primary p-2 rounded-full">
+              <ShoppingCart className="w-5 h-5" />
             </div>
-            <div className="text-xs md:text-sm">
-                <p>
+            <div className="text-xs">
+                <p className="text-[13px]">
                     <span className="font-bold text-primary">{currentPurchase.name}</span> de {currentPurchase.city} acabou de comprar.
                 </p>
                 <div className="flex items-center gap-2 text-gray-500 mt-1">
-                    <div className="w-4 h-4 md:w-auto md:h-auto">{currentPurchase.icon}</div>
-                    <span className="font-medium text-[10px] md:text-xs">{currentPurchase.method}</span>
-                    <span className="text-gray-400 text-xs">•</span>
-                    <span className="text-[10px] md:text-xs">{currentPurchase.time}</span>
+                    <div className="w-4 h-4">{currentPurchase.icon}</div>
+                    <span className="font-medium text-[11px]">{currentPurchase.method}</span>
+                    <span className="text-gray-400 text-[11px]">•</span>
+                    <span className="text-[11px]">{currentPurchase.time}</span>
                 </div>
             </div>
           </div>
