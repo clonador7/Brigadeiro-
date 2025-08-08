@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Check, Lock, ArrowRight, Star } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 const includedItems = [
   "Mais de 70 receitas testadas e validadas",
@@ -15,12 +16,7 @@ const includedItems = [
 ];
 
 export function OfferSection() {
-  const handleScroll = () => {
-    const element = document.getElementById('purchase-section');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  const checkoutUrl = "https://lastlink.com/p/CBBB6CB17/checkout-payment/";
 
   return (
     <section id="purchase-section" className="w-full py-12 md:py-24 bg-accent">
@@ -79,9 +75,11 @@ export function OfferSection() {
 
               <p className="font-semibold text-muted-foreground -mt-2">Pagamento Único</p>
               
-              <Button onClick={handleScroll} size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group h-auto relative">
-                <span className="text-center w-full px-4">Quero meu acesso!</span>
-                <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform absolute right-5" />
+              <Button asChild size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group h-auto relative">
+                <Link href={checkoutUrl}>
+                    <span className="text-center w-full px-4">Quero meu acesso!</span>
+                    <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform absolute right-5" />
+                </Link>
               </Button>
               
               <div className="flex justify-center items-center gap-2 pt-2">

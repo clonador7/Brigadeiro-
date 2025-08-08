@@ -1,15 +1,11 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import { ScallopedDivider } from "./ScallopedDivider";
 
 export function FinalCta() {
-  const handleScroll = () => {
-    const element = document.getElementById('purchase-section');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  const checkoutUrl = "https://lastlink.com/p/CBBB6CB17/checkout-payment/";
 
   return (
     <section className="w-full bg-accent">
@@ -23,8 +19,10 @@ export function FinalCta() {
             Não perca a chance de transformar sua paixão em um negócio de sucesso. O desconto é por tempo limitado!
           </p>
           <div className="w-full max-w-md mx-auto pt-4">
-            <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-8 rounded-full" onClick={handleScroll}>
-              Quero aproveitar o desconto!
+            <Button asChild size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-8 rounded-full">
+              <Link href={checkoutUrl}>
+                Quero aproveitar o desconto!
+              </Link>
             </Button>
           </div>
         </div>

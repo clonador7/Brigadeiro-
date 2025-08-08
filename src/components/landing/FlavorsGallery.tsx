@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
+import Link from "next/link";
 import { ScallopedDivider } from "./ScallopedDivider";
 
 const flavors = [
@@ -12,12 +13,7 @@ const flavors = [
 ];
 
 export function FlavorsGallery() {
-  const handleScroll = () => {
-    const element = document.getElementById('purchase-section');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  const checkoutUrl = "https://lastlink.com/p/CBBB6CB17/checkout-payment/";
 
   return (
     <section className="w-full bg-white">
@@ -49,8 +45,10 @@ export function FlavorsGallery() {
           ))}
         </div>
         <div className="flex justify-center">
-            <Button size="lg" className="w-full max-w-sm bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg py-7 rounded-full" onClick={handleScroll}>
-                QUERO GARANTIR MEU DESCONTO
+            <Button asChild size="lg" className="w-full max-w-sm bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg py-7 rounded-full">
+                <Link href={checkoutUrl}>
+                  QUERO GARANTIR MEU DESCONTO
+                </Link>
             </Button>
         </div>
       </div>
