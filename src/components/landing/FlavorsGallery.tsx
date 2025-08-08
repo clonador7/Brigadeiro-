@@ -50,7 +50,7 @@ export function FlavorsGallery() {
         </div>
         <div className="flex justify-center">
             <Button size="lg" className="w-full max-w-sm bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg py-7 rounded-full" onClick={handleScroll}>
-                QUERO TODAS AS RECEITAS!
+                QUERO GARANTIR MEU DESCONTO
             </Button>
         </div>
       </div>
