@@ -14,8 +14,8 @@ import * as React from "react"
 
 const testimonials = [
   {
-    image: "https://i.imgur.com/Tp5OQ8Z.png",
-    hint: "ebook cover"
+    image: "https://i.imgur.com/NLY6Vy9.png",
+    hint: "chat message testimonial"
   },
   {
     image: "https://i.imgur.com/cskmH3T.png",
