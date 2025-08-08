@@ -61,12 +61,12 @@ export function OfferSection() {
                     R$19,90
                 </p>
                 <p className="font-semibold text-primary/80 text-lg -mt-2 uppercase tracking-wider">Pagamento Único</p>
-                <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-7 rounded-full transition-transform hover:scale-105 group">
-                  GARANTIR MEU DESCONTO AGORA! <ArrowRight className="w-6 h-6 ml-2 group-hover:translate-x-1 transition-transform" />
+                <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group whitespace-normal h-auto">
+                  GARANTIR MEU DESCONTO AGORA! <ArrowRight className="w-6 h-6 ml-2 group-hover:translate-x-1 transition-transform inline-block" />
                 </Button>
                 <p className="text-sm text-muted-foreground font-medium">Oferta por tempo limitado!</p>
                 <div className="flex justify-center items-center gap-4 pt-2">
-                    <div className="flex items-center gap-1.5 text-muted-foreground">
+                    <div className="flex items-center gap-1.5 text-blue-600">
                         <Lock className="w-5 h-5"/>
                         <span className="text-sm font-medium">Compra 100% Segura</span>
                     </div>
