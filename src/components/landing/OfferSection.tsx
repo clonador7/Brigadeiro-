@@ -38,16 +38,18 @@ export function OfferSection() {
             className="rounded-xl shadow-2xl transform -rotate-3 hover:rotate-0 transition-transform duration-300"
             data-ai-hint="ebook cover recipe"
           />
-          <div className="text-center bg-white/50 p-6 rounded-2xl shadow-inner">
-            <p className="font-bold text-primary text-2xl">De <span className="line-through">R$97</span> por apenas:</p>
-            <p className="font-bold text-primary text-4xl sm:text-5xl my-2">
-              <span className="text-2xl">8x de</span> R$ 5,38
-            </p>
-            <p className="font-semibold text-muted-foreground text-xl">ou R$37 à vista</p>
+          <div className="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-6 border-4 border-primary/50 transform transition-transform hover:scale-105">
+            <div className="text-center space-y-4">
+               <p className="font-bold text-primary text-xl">De <span className="line-through">R$97</span> por apenas:</p>
+                <p className="font-bold text-primary text-6xl">
+                    R$19,90
+                </p>
+                <p className="font-semibold text-muted-foreground text-lg">Pagamento único!</p>
+                <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-7 rounded-full">
+                  COMPRAR AGORA!
+                </Button>
+            </div>
           </div>
-           <Button size="lg" className="w-full max-w-sm bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg py-7 rounded-full">
-              COMPRAR AGORA!
-            </Button>
         </div>
       </div>
     </section>
