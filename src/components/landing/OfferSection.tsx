@@ -19,7 +19,7 @@ export function OfferSection() {
   const checkoutUrl = "https://lastlink.com/p/CBBB6CB17/checkout-payment/";
 
   return (
-    <section id="purchase-section" className="w-full py-12 md:py-24 bg-accent">
+    <section className="w-full py-12 md:py-24 bg-accent">
       <div className="container grid items-center justify-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-24">
         <div className="space-y-8">
           <div className="space-y-3">
@@ -50,6 +50,7 @@ export function OfferSection() {
             data-ai-hint="ebook cover brigadeiro"
           />
           <motion.div 
+            id="purchase-section"
             className="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-2 border border-primary/10"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
