@@ -20,31 +20,25 @@ export function SocialProofPopup() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
-    // Start showing popup after an initial delay
-    const initialTimeout = setTimeout(() => {
-        setIsVisible(true);
+    let timer: NodeJS.Timeout;
 
-        // Hide it after 7 seconds
-        setTimeout(() => {
-            setIsVisible(false);
-            setCurrentIndex((prevIndex) => (prevIndex + 1) % purchaseData.length);
-        }, 7000);
+    const showNextPopup = () => {
+      setIsVisible(true);
+      timer = setTimeout(() => {
+        setIsVisible(false);
+        setCurrentIndex((prevIndex) => (prevIndex + 1) % purchaseData.length);
+        // Schedule the next popup
+        timer = setTimeout(showNextPopup, 8000); // 8 seconds delay between popups
+      }, 7000); // Popup is visible for 7 seconds
+    };
 
-        // Then set the interval for subsequent popups
-        const showInterval = setInterval(() => {
-          setIsVisible(true);
-          setTimeout(() => {
-            setIsVisible(false);
-            setCurrentIndex((prevIndex) => (prevIndex + 1) % purchaseData.length);
-          }, 7000); // Popup stays visible for 7 seconds
-        }, 15000); // Popup appears every 15 seconds
+    // Initial delay before the first popup
+    const initialTimeout = setTimeout(showNextPopup, 5000);
 
-        return () => clearInterval(showInterval);
-
-    }, 5000); // Initial delay of 5 seconds
-
-
-    return () => clearTimeout(initialTimeout);
+    return () => {
+      clearTimeout(initialTimeout);
+      clearTimeout(timer);
+    };
   }, []);
   
   const currentPurchase = purchaseData[currentIndex];
