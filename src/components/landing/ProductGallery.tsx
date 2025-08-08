@@ -15,7 +15,7 @@ const images = [
   { src: "https://i.imgur.com/S4LCbde.png", alt: "Brigadeiros in molds", hint: "gourmet brigadeiro box" },
   { src: "https://i.imgur.com/3OCcZFr.png", alt: "Colorful brigadeiros", hint: "assorted brigadeiros" },
   { src: "https://i.imgur.com/tExGArD.png", alt: "Detailed brigadeiro with sprinkles", hint: "sprinkles brigadeiro" },
-  { src: "https://placehold.co/400x400.png", alt: "Gourmet brigadeiro presentation", hint: "brigadeiro platter" },
+  { src: "https://i.imgur.com/fBcqok4.png", alt: "Gourmet brigadeiro presentation", hint: "brigadeiro platter" },
   { src: "https://placehold.co/400x400.png", alt: "Detailed brigadeiro", hint: "decorated brigadeiro" },
 ];
 
