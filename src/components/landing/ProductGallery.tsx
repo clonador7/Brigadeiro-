@@ -10,11 +10,11 @@ import {
 } from "@/components/ui/carousel";
 
 const images = [
-  { src: "https://placehold.co/600x400.png", alt: "Brigadeiros in molds", hint: "gourmet brigadeiro box" },
-  { src: "https://placehold.co/600x400.png", alt: "Colorful brigadeiros", hint: "assorted brigadeiros" },
-  { src: "https://placehold.co/600x400.png", alt: "Chocolate brigadeiro being rolled", hint: "chocolate brigadeiro roll" },
-  { src: "https://placehold.co/600x400.png", alt: "Gourmet brigadeiro presentation", hint: "brigadeiro platter" },
-  { src: "https://placehold.co/600x400.png", alt: "Detailed brigadeiro", hint: "decorated brigadeiro" },
+  { src: "https://placehold.co/400x400.png", alt: "Brigadeiros in molds", hint: "gourmet brigadeiro box" },
+  { src: "https://placehold.co/400x400.png", alt: "Colorful brigadeiros", hint: "assorted brigadeiros" },
+  { src: "https://placehold.co/400x400.png", alt: "Chocolate brigadeiro being rolled", hint: "chocolate brigadeiro roll" },
+  { src: "https://placehold.co/400x400.png", alt: "Gourmet brigadeiro presentation", hint: "brigadeiro platter" },
+  { src: "https://placehold.co/400x400.png", alt: "Detailed brigadeiro", hint: "decorated brigadeiro" },
 ];
 
 export function ProductGallery() {
@@ -38,9 +38,9 @@ export function ProductGallery() {
                     <Image
                       src={image.src}
                       alt={image.alt}
-                      width={600}
+                      width={400}
                       height={400}
-                      className="w-full h-full rounded-2xl object-cover"
+                      className="w-full h-full rounded-2xl object-cover aspect-square"
                       data-ai-hint={image.hint}
                     />
                 </div>
