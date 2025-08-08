@@ -46,7 +46,7 @@ export function OfferSection() {
         </div>
         <div className="flex flex-col items-center gap-8">
           <Image
-            src="https://i.imgur.com/t637Cmu.png"
+            src="https://i.imgur.com/rUQ9Oym.png"
             width={400}
             height={500}
             alt="Capa do E-book Dossiê do Brigadeiro"
