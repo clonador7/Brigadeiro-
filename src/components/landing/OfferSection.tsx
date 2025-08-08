@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { Check, Lock } from "lucide-react";
+import { Check, Lock, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
@@ -46,21 +46,25 @@ export function OfferSection() {
             data-ai-hint="chat message review"
           />
           <motion.div 
-            className="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-1 border-2 border-primary/20"
+            className="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-1 border-2 border-primary/20 relative overflow-hidden"
             initial={{ opacity: 0, y: 50, scale: 0.95 }}
             whileInView={{ opacity: 1, y: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
           >
+            <div className="absolute top-0 right-0 bg-destructive text-destructive-foreground font-bold text-lg px-6 py-2 rounded-bl-2xl shadow-lg z-10">
+              80% OFF
+            </div>
             <div className="bg-gradient-to-br from-background via-white to-background rounded-[22px] p-6 text-center space-y-4">
                <p className="font-bold text-destructive text-xl">De <span className="line-through">R$97</span> por apenas:</p>
                 <p className="font-headline text-primary text-7xl">
                     R$19,90
                 </p>
-                <p className="font-semibold text-muted-foreground text-lg -mt-2">Pagamento único!</p>
-                <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-7 rounded-full transition-transform hover:scale-105">
-                  COMPRAR AGORA!
+                <p className="font-semibold text-primary/80 text-lg -mt-2 uppercase tracking-wider">Pagamento Único</p>
+                <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-7 rounded-full transition-transform hover:scale-105 group">
+                  GARANTIR MEU DESCONTO AGORA! <ArrowRight className="w-6 h-6 ml-2 group-hover:translate-x-1 transition-transform" />
                 </Button>
+                <p className="text-sm text-muted-foreground font-medium">Oferta por tempo limitado!</p>
                 <div className="flex justify-center items-center gap-4 pt-2">
                     <div className="flex items-center gap-1.5 text-muted-foreground">
                         <Lock className="w-5 h-5"/>
