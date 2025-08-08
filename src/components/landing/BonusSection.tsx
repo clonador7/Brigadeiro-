@@ -21,7 +21,7 @@ export function BonusSection() {
           <Card className="mt-8 rounded-3xl shadow-xl overflow-hidden group">
             <div className="relative">
               <Image
-                src="https://placehold.co/800x450.png"
+                src="https://i.imgur.com/CU4VJd3.png"
                 width={800}
                 height={450}
                 alt="Bonus class thumbnail"
