@@ -11,7 +11,7 @@ export function AboutExpert() {
             <h2 className="font-headline text-4xl text-primary mb-4">Olá, eu sou a Bruna!</h2>
             <div className="space-y-4 text-muted-foreground text-lg">
                 <p>
-                Sou confeiteira, apaixonada por criar doces que contam histórias. Minha jornada com brigadeiros começou na cozinha de casa e hoje se transformou em uma comunidade com mais de <strong>250 mil seguidores</strong>.
+                Sou confeiteira, apaixonada por criar doces que contam histórias. Minha jornada com brigadeiros começou na cozinha de casa e hoje se transformou em uma comunidade com mais de <strong>94 mil seguidores</strong>.
                 </p>
                 <p>
                 Já ajudei mais de <strong>7 mil alunas</strong> a aprimorarem suas técnicas e a construírem seus próprios negócios de sucesso. Criei o Dossiê do Brigadeiro para compartilhar com você todos os segredos que aprendi, de forma simples e prática.
