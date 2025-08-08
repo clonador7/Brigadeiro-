@@ -8,7 +8,7 @@ import { ScallopedDivider } from "./ScallopedDivider";
 const flavors = [
   { name: "Açai", image: "https://i.imgur.com/LEWx6pA.png", hint: "acai brigadeiro" },
   { name: "Kiwi", image: "https://i.imgur.com/lM6bG89.png", hint: "kiwi brigadeiro" },
-  { name: "Morango", image: "https://i.imgur.com/iC2V93s.png", hint: "strawberry brigadeiro" },
+  { name: "Pitya", image: "https://i.imgur.com/iC2V93s.png", hint: "pitaya brigadeiro" },
 ];
 
 export function FlavorsGallery() {
