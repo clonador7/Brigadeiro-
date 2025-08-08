@@ -6,7 +6,7 @@ import Image from "next/image";
 import { ScallopedDivider } from "./ScallopedDivider";
 
 const flavors = [
-  { name: "Açaí", image: "https://placehold.co/400x400.png", hint: "acai brigadeiro" },
+  { name: "Ninho c/ Nutella", image: "https://i.imgur.com/LEWx6pA.png", hint: "ninho nutella brigadeiro" },
   { name: "Kiwi", image: "https://placehold.co/400x400.png", hint: "kiwi brigadeiro" },
   { name: "Pitaya", image: "https://placehold.co/400x400.png", hint: "pitaya brigadeiro" },
 ];
