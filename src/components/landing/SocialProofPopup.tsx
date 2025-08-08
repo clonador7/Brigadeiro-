@@ -59,19 +59,19 @@ export function SocialProofPopup() {
           transition={{ type: 'spring', stiffness: 100, damping: 20 }}
           className="fixed bottom-4 left-4 z-50"
         >
-          <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-3 max-w-[calc(100vw-2rem)] flex items-start gap-3 md:max-w-sm">
-            <div className="bg-primary/10 text-primary p-2 rounded-full">
-              <ShoppingCart className="w-5 h-5" />
+          <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-2.5 max-w-[280px] flex items-start gap-2.5">
+            <div className="bg-primary/10 text-primary p-1.5 rounded-full">
+              <ShoppingCart className="w-4 h-4" />
             </div>
             <div className="text-xs">
-                <p className="text-[13px]">
+                <p className="text-[12px] leading-tight">
                     <span className="font-bold text-primary">{currentPurchase.name}</span> de {currentPurchase.city} acabou de comprar.
                 </p>
-                <div className="flex items-center gap-2 text-gray-500 mt-1">
-                    <div className="w-4 h-4">{currentPurchase.icon}</div>
-                    <span className="font-medium text-[11px]">{currentPurchase.method}</span>
-                    <span className="text-gray-400 text-[11px]">•</span>
-                    <span className="text-[11px]">{currentPurchase.time}</span>
+                <div className="flex items-center gap-1.5 text-gray-500 mt-1.5">
+                    <div className="w-3.5 h-3.5 flex items-center justify-center">{currentPurchase.icon}</div>
+                    <span className="font-medium text-[10px]">{currentPurchase.method}</span>
+                    <span className="text-gray-400 text-[10px]">•</span>
+                    <span className="text-[10px]">{currentPurchase.time}</span>
                 </div>
             </div>
           </div>
