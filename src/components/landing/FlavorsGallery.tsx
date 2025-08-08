@@ -13,8 +13,6 @@ const flavors = [
 ];
 
 export function FlavorsGallery() {
-  const checkoutUrl = "https://lastlink.com/p/CBBB6CB17/checkout-payment/";
-
   return (
     <section className="w-full bg-white">
       <ScallopedDivider colorClassName="text-white" flip />
@@ -46,7 +44,7 @@ export function FlavorsGallery() {
         </div>
         <div className="flex justify-center">
             <Button asChild size="lg" className="w-full max-w-sm bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg py-7 rounded-full">
-                <Link href={checkoutUrl}>
+                <Link href="#purchase-section">
                   QUERO GARANTIR MEU DESCONTO
                 </Link>
             </Button>

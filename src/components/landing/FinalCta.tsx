@@ -5,8 +5,6 @@ import Link from "next/link";
 import { ScallopedDivider } from "./ScallopedDivider";
 
 export function FinalCta() {
-  const checkoutUrl = "https://lastlink.com/p/CBBB6CB17/checkout-payment/";
-
   return (
     <section className="w-full bg-accent">
       <ScallopedDivider colorClassName="text-background" />
@@ -20,7 +18,7 @@ export function FinalCta() {
           </p>
           <div className="w-full max-w-md mx-auto pt-4">
             <Button asChild size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-xl py-8 rounded-full">
-              <Link href={checkoutUrl}>
+              <Link href="#purchase-section">
                 Quero aproveitar o desconto!
               </Link>
             </Button>
