@@ -42,12 +42,12 @@ export function OfferSection() {
         </div>
         <div className="flex flex-col items-center gap-6">
           <Image
-            src="https://i.imgur.com/lSqS1fd.png"
+            src="https://i.imgur.com/KA3VH4E.png"
             width={400}
             height={500}
-            alt="E-book Dossiê do Brigadeiro"
+            alt="Depoimento de aluna"
             className="rounded-xl shadow-2xl transform -rotate-3 hover:rotate-0 transition-transform duration-300"
-            data-ai-hint="ebook cover recipe"
+            data-ai-hint="chat message review"
           />
           <motion.div 
             className="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-1 border-2 border-primary/20"
