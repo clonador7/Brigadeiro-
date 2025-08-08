@@ -20,8 +20,15 @@ const includedItems = [
 ];
 
 export function OfferSection() {
+  const handleScroll = () => {
+    const element = document.getElementById('purchase-section');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
-    <section className="w-full py-12 md:py-24 bg-accent">
+    <section id="purchase-section" className="w-full py-12 md:py-24 bg-accent">
       <div className="container grid items-center justify-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-16">
         <div className="space-y-6">
           <h2 className="text-3xl font-bold tracking-tighter text-primary md:text-4xl/tight">
@@ -56,12 +63,12 @@ export function OfferSection() {
               80% OFF
             </div>
             <div className="bg-gradient-to-br from-background via-white to-background rounded-[22px] p-6 text-center space-y-4">
-               <p className="font-bold text-destructive text-xl">De <span className="line-through">R$97</span> por apenas:</p>
+               <p className="font-bold text-red-600 text-xl">De <span className="line-through">R$97</span> por apenas:</p>
                 <p className="font-headline text-primary text-7xl">
                     R$19,90
                 </p>
                 <p className="font-semibold text-primary/80 text-lg -mt-2 uppercase tracking-wider">Pagamento Único</p>
-                <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group whitespace-nowrap h-auto relative">
+                <Button onClick={handleScroll} size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group whitespace-nowrap h-auto relative">
                   <span className="text-center w-full px-8">GARANTIR MEU DESCONTO AGORA!</span>
                   <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform absolute right-4" />
                 </Button>

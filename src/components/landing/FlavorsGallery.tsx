@@ -12,6 +12,13 @@ const flavors = [
 ];
 
 export function FlavorsGallery() {
+  const handleScroll = () => {
+    const element = document.getElementById('purchase-section');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section className="w-full bg-white">
       <ScallopedDivider colorClassName="text-white" flip />
@@ -42,7 +49,7 @@ export function FlavorsGallery() {
           ))}
         </div>
         <div className="flex justify-center">
-            <Button size="lg" className="w-full max-w-sm bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg py-7 rounded-full">
+            <Button size="lg" className="w-full max-w-sm bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg py-7 rounded-full" onClick={handleScroll}>
                 QUERO TODAS AS RECEITAS!
             </Button>
         </div>
