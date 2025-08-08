@@ -53,7 +53,7 @@ export function OfferSection() {
             transition={{ duration: 0.7, ease: "easeOut" }}
           >
             <div className="bg-gradient-to-br from-background via-white to-background rounded-[22px] p-6 text-center space-y-4">
-               <p className="font-bold text-primary text-xl">De <span className="line-through">R$97</span> por apenas:</p>
+               <p className="font-bold text-destructive text-xl">De <span className="line-through">R$97</span> por apenas:</p>
                 <p className="font-headline text-primary text-7xl">
                     R$19,90
                 </p>
