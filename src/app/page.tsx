@@ -10,6 +10,7 @@ import { GuaranteeSection } from '@/components/landing/GuaranteeSection';
 import { AboutExpert } from '@/components/landing/AboutExpert';
 import { Faq } from '@/components/landing/Faq';
 import { FinalCta } from '@/components/landing/FinalCta';
+import { SocialProofPopup } from '@/components/landing/SocialProofPopup';
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
         <Faq />
         <FinalCta />
       </main>
+      <SocialProofPopup />
     </div>
   );
 }
