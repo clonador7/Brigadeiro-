@@ -76,7 +76,6 @@ export function OfferSection() {
                         <ShieldCheck className="w-5 h-5"/>
                         <span className="text-sm font-medium">Pagamento Seguro</span>
                     </div>
-                    <PixIcon />
                 </div>
             </div>
           </motion.div>
