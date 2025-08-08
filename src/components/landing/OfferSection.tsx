@@ -79,14 +79,14 @@ export function OfferSection() {
 
               <p className="font-semibold text-muted-foreground -mt-2">Pagamento Único</p>
               
-              <Button onClick={handleScroll} size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group whitespace-nowrap h-auto relative">
-                <span className="text-center w-full px-4">QUERO MEU ACESSO IMEDIATO</span>
+              <Button onClick={handleScroll} size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group h-auto relative">
+                <span className="text-center w-full px-4">Quero meu acesso!</span>
                 <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform absolute right-5" />
               </Button>
               
               <div className="flex justify-center items-center gap-2 pt-2">
-                  <Lock className="w-4 h-4 text-blue-600/80"/>
-                  <span className="text-sm font-medium text-blue-600/80">Compra 100% Segura</span>
+                  <Lock className="w-4 h-4 text-blue-600"/>
+                  <span className="text-sm font-medium text-blue-600">Compra 100% Segura</span>
               </div>
             </div>
           </motion.div>
