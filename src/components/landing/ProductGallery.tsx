@@ -12,7 +12,7 @@ import Autoplay from "embla-carousel-autoplay"
 import * as React from "react"
 
 const images = [
-  { src: "https://placehold.co/400x400.png", alt: "Brigadeiros in molds", hint: "gourmet brigadeiro box" },
+  { src: "https://i.imgur.com/S4LCbde.png", alt: "Brigadeiros in molds", hint: "gourmet brigadeiro box" },
   { src: "https://placehold.co/400x400.png", alt: "Colorful brigadeiros", hint: "assorted brigadeiros" },
   { src: "https://placehold.co/400x400.png", alt: "Chocolate brigadeiro being rolled", hint: "chocolate brigadeiro roll" },
   { src: "https://placehold.co/400x400.png", alt: "Gourmet brigadeiro presentation", hint: "brigadeiro platter" },
