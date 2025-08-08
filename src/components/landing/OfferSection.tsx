@@ -38,12 +38,12 @@ export function OfferSection() {
         </div>
         <div className="flex flex-col items-center gap-6">
           <Image
-            src="https://i.imgur.com/KA3VH4E.png"
+            src="https://i.imgur.com/t637Cmu.png"
             width={400}
             height={500}
-            alt="Depoimento de aluna"
+            alt="Capa do E-book Dossiê do Brigadeiro"
             className="rounded-xl shadow-2xl transform -rotate-3 hover:rotate-0 transition-transform duration-300"
-            data-ai-hint="chat message review"
+            data-ai-hint="ebook cover brigadeiro"
           />
           <motion.div 
             className="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-1 border-2 border-primary/20 relative overflow-hidden"
@@ -62,7 +62,7 @@ export function OfferSection() {
                 </p>
                 <p className="font-semibold text-primary/80 text-lg -mt-2 uppercase tracking-wider">Pagamento Único</p>
                 <Button size="lg" className="w-full bg-cta text-white hover:bg-cta/90 shadow-lg font-bold text-lg md:text-xl py-7 rounded-full transition-transform hover:scale-105 group whitespace-normal h-auto">
-                  GARANTIR MEU DESCONTO AGORA! <ArrowRight className="w-6 h-6 ml-2 group-hover:translate-x-1 transition-transform inline-block" />
+                  <span className="text-center w-full">GARANTIR MEU DESCONTO AGORA!</span> <ArrowRight className="w-6 h-6 ml-2 group-hover:translate-x-1 transition-transform inline-block absolute right-4" />
                 </Button>
                 <p className="text-sm text-muted-foreground font-medium">Oferta por tempo limitado!</p>
                 <div className="flex justify-center items-center gap-4 pt-2">
