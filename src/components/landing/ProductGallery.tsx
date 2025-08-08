@@ -8,6 +8,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay"
+import * as React from "react"
 
 const images = [
   { src: "https://placehold.co/400x400.png", alt: "Brigadeiros in molds", hint: "gourmet brigadeiro box" },
@@ -18,6 +20,10 @@ const images = [
 ];
 
 export function ProductGallery() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true })
+  )
+
   return (
     <section className="w-full py-12 md:py-24 bg-background">
       <div className="container px-4 md:px-6">
@@ -30,6 +36,9 @@ export function ProductGallery() {
         <Carousel 
           className="w-full max-w-4xl mx-auto" 
           opts={{ loop: true }}
+          plugins={[plugin.current]}
+          onMouseEnter={plugin.current.stop}
+          onMouseLeave={plugin.current.reset}
         >
           <CarouselContent>
             {images.map((image, index) => (
