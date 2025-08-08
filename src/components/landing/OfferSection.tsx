@@ -6,11 +6,17 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 
 const includedItems = [
-  "E-book Dossiê do Brigadeiro com 70+ receitas",
-  "Aula em vídeo sobre o ponto perfeito",
-  "Guia de precificação e custos",
-  "Dicas de embalagens e apresentação",
-  "Acesso a grupo VIP de alunas",
+  "Mais de 70 receitas testadas e validadas, entre sabores tradicionais, os diferentões, alcoólicos e com frutas!",
+  "Precificação",
+  "UMA video aula introdutória",
+  "Validade dos brigadeiros",
+  "Erros mais comuns",
+  "Como identificar o ponto correto do brigadeiro",
+  "Itens necessários",
+  "Como enrolar o brigadeiro",
+  "Melhores marcas",
+  "Dicas de fotos e vídeos",
+  "Como fazer R$2.500,00 por mês",
 ];
 
 const PixIcon = (props: React.SVGProps<SVGSVGElement>) => (
