@@ -5,8 +5,8 @@ import Image from "next/image";
 
 const testimonials = [
   {
-    image: "https://i.imgur.com/KA3VH4E.png",
-    hint: "chat message review"
+    image: "https://i.imgur.com/Tp5OQ8Z.png",
+    hint: "ebook cover"
   },
   {
     image: "https://i.imgur.com/vU33b2N.png",
