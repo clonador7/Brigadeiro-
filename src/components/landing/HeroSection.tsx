@@ -28,7 +28,7 @@ export function HeroSection() {
             </Button>
           </div>
           <div className="flex justify-center items-center gap-2 sm:gap-4 pt-8 w-full max-w-2xl mx-auto">
-              <Image src="https://placehold.co/150x150.png" alt="Brigadeiro Rosa" width={150} height={150} className="rounded-full object-cover shadow-lg w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40" data-ai-hint="pink brigadeiro" />
+              <Image src="https://i.imgur.com/s4187P2.png" alt="Brigadeiros gourmet" width={150} height={150} className="rounded-full object-cover shadow-lg w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40" data-ai-hint="gourmet brigadeiro" />
               <Image src="https://placehold.co/200x200.png" alt="Morangos com chocolate" width={200} height={200} className="rounded-full object-cover shadow-lg transform -translate-y-4 w-28 h-28 sm:w-40 sm:h-40 md:w-48 md:h-48" data-ai-hint="strawberries chocolate" />
               <Image src="https://placehold.co/150x150.png" alt="Textura de Chocolate" width={150} height={150} className="rounded-full object-cover shadow-lg w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40" data-ai-hint="chocolate texture" />
           </div>
